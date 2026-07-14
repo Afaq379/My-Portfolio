@@ -1,0 +1,390 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.navbour {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+    background-color: #0A192F;
+}
+
+#port {
+    color: white;
+    font-size: 40px;
+    padding-left: 40px;
+
+}
+
+#folio {
+    color: #00ffff;
+    font-size: 40px;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    background-color: #0A192F;
+    margin-left: 120px;
+    border: none;
+    transition: transform 0.3s ease;
+
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    color: #00ffff;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#Down_CV {
+    background-color: darkmagenta;
+    color: white;
+    margin-left: 160px;
+    font-size: 23px;
+    padding: 6px;
+    border-radius: 7px;
+    transition: transform 0.3s ease;
+}
+
+#Down_CV:hover {
+    color: yellow;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+    width: 100%;
+    height: 700px;
+    background-color: #0A192F;
+}
+
+
+.hero-section {
+    display: flex;
+    align-items: center;
+}
+
+.image-div {
+    width: 45%;
+
+}
+
+
+#image {
+    width: 300px;
+    height: 300px;
+    background-color: rebeccapurple;
+    margin-top: 100px;
+    margin-left: 190px;
+    border-radius: 50%;
+    background-image: url(img.png);
+    background-size: cover;
+    border: 3px solid #00ffff;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+    transition: transform 0.3s ease;
+}
+
+#image:hover {
+    transform: scale(1.05);
+     box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff, 0 0 60px #00ffff;
+}
+
+.text-div {
+    color: white;
+    margin-top: 40px;
+}
+
+#my-name {
+    font-weight: bold;
+    font-size: 45px;
+}
+
+h2 {
+    display: inline;
+}
+
+#my-field {
+    color: skyblue;
+    display: inline;
+    font-size: 29px;
+    font-weight: bold;
+}
+
+#random-text {
+    margin: 20px 0 0 0;
+    padding: 0;
+    text-indent: 0;
+    text-align: left;
+    max-width: 500px;
+}
+
+
+
+
+
+/* About Page*/
+.AboutSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+
+}
+
+#AboutWord {
+    display: inline;
+    color: white;
+    font-weight: bold;
+    font-size: 45px;
+}
+
+#MeWord {
+    display: inline;
+    color: #00ffff;
+    font-weight: bold;
+    font-size: 45px;
+}
+
+.Introduction-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.MyIntro {
+    width: 650px;
+    height: 470px;
+    border: 4px solid #00ffff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+}
+.MyIntro:hover{
+    box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff;
+}
+
+#MyIntro-Text {
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    line-height: 35px;
+}
+
+
+
+
+/* Skills page */
+.Skills-HeroSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#My {
+    color: white;
+    display: inline;
+    font-size: 45px;
+     font-weight: bold;
+}
+
+
+#skills {
+    color: #00ffff;
+    display: inline;
+    font-size: 45px;
+     font-weight: bold;
+}
+
+.skills-divs{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 400px;
+}
+
+
+.C-language-div{
+    display: inline;
+    width: 350px;
+    height: 250px;
+    border:4px solid #00ffff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+    padding: 10px;
+}
+.C-language-div:hover{
+ box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff;
+}
+#C-lang-title{
+    color: white;
+    font-size: 30px;
+    margin-left: 80px;
+    margin-top: 10px;
+}
+#C-lang-text{
+    color: white;
+    font-size: 20px;
+    line-height: 25px;
+    margin-top: 9px;
+    margin-left: 8px;
+}
+
+
+.Java-language-div{
+     
+    width: 350px;
+    height: 250px;
+    border:4px solid #00ffff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+    padding: 10px;
+}
+.Java-language-div:hover{
+ box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff;
+}
+#Java-lang-title{
+    color: white;
+    font-size: 30px;
+    margin-left: 80px;
+    margin-top: 10px;
+}
+#Java-lang-text{
+    color: white;
+    font-size: 20px;
+    line-height: 25px;
+    margin-top: 9px;
+    margin-left: 8px;
+}
+
+
+.html-css-js-div{
+    width: 350px;
+    height: 250px;
+    border:4px solid #00ffff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+    padding: 10px;
+}
+.html-css-js-div:hover{
+ box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff;
+}
+#html-css-jv-title{
+    color: white;
+    font-size: 30px;
+    margin-left: 18px;
+    margin-top: 10px;
+}
+#html-css-jv-text{
+    color: white;
+    font-size: 20px;
+    line-height: 25px;
+    margin-top: 9px;
+    margin-left: 8px;   
+}
+
+
+
+/* Contact Row */
+.Contact-div{
+      display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 400px;
+}
+
+.Location-div{
+     display: inline;
+    width: 350px;
+    height: 250px;
+    border:4px solid #00ffff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+    padding: 10px;
+}
+.Location-div:hover{
+    box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff; 
+}
+#Lcoation-icon{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+#Location-text{
+    color: white;
+    font-size: 23px;
+     font-weight: bold;
+    line-height: 28px;
+    margin-top: 40px;
+
+    margin-left: 20px;
+}
+
+
+.Phone-div{
+  width: 350px;
+    height: 250px;
+    border:4px solid #00ffff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+    padding: 10px;    
+}
+
+.Phone-div:hover{
+ box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff;
+}
+#Phone-icon{
+     display: flex;
+     justify-content: center;
+     align-items: center; 
+}
+
+#Phone-text{
+     color: white;
+    font-size: 23px;
+     font-weight: bold;
+    line-height: 25px;
+    margin-top: 60px;
+    margin-left: 100px;
+}
+
+.Email-div{
+      width: 350px;
+    height: 250px;
+    border:4px solid #00ffff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #00ffff, 0 0 7px #00ffff, 0 0 10px #00ffff;
+    padding: 10px;
+}
+.Email-div:hover{
+ box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff;
+}
+#Email-icon{
+       display: flex;
+     justify-content: center;
+     align-items: center; 
+}
+
+#Email-text{
+   color: white;
+   font-weight: bold;
+    font-size: 23px;
+    line-height: 25px;
+    margin-top: 60px;
+    margin-left: 65px;
+}
+
+ i{
+    color: white;
+    font-size: 40px;
+    margin-top: 10px;
+ }
